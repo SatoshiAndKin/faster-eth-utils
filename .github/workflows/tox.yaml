@@ -26,7 +26,7 @@ jobs:
     # Docker 29.4.2 on Ubuntu 26.04 rejects legacy i386 socketcall.
     runs-on: ${{ matrix.os == 'ubuntu-latest' && matrix.architecture == 'x86' && 'ubuntu-24.04' || matrix.os }}
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         jobtype:
         - core
