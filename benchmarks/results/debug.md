@@ -1,8 +1,8 @@
-#### [faster_eth_utils.debug](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/major-github-artifact-actions/faster_eth_utils/debug.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/major-github-artifact-actions/benchmarks/test_debug_benchmarks.py)
+#### [faster_eth_utils.debug](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/faster_eth_utils/debug.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/benchmarks/test_debug_benchmarks.py)
 
 | Function | Reference Mean | Faster Mean | % Change | Speedup (%) | x Faster | Faster |
 |----------|---------------|-------------|----------|-------------|----------|--------|
-| `get_environment_summary` | 0.2486553257999958 | 0.2473244417999922 | 0.54% | 0.54% | 1.01x | ✅ |
-| `pip_freeze` | 0.2457512348000023 | 0.25204159000001025 | -2.56% | -2.50% | 0.98x | ❌ |
-| `platform_info` | 2.938503382296445e-06 | 3.2898783258366666e-06 | -11.96% | -10.68% | 0.89x | ❌ |
-| `python_version` | 1.124387966443739e-06 | 1.355482243259629e-06 | -20.55% | -17.05% | 0.83x | ❌ |
+| `get_environment_summary` | 0.20597950979999952 | 0.21106893739998894 | -2.47% | -2.41% | 0.98x | ❌ |
+| `pip_freeze` | 0.20758174579999605 | 0.2068208650000088 | 0.37% | 0.37% | 1.00x | ✅ |
+| `platform_info` | 2.344644065771851e-06 | 2.5561336557755842e-06 | -9.02% | -8.27% | 0.92x | ❌ |
+| `python_version` | 1.034469285798075e-06 | 1.1535384216856793e-06 | -11.51% | -10.32% | 0.90x | ❌ |
