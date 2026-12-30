@@ -1,1 +1,2 @@
-mypy[mypyc]>=2.5,<2.6
+mypy[mypyc]>=2.2.0,<=2.5.0; python_version == "3.13"
+mypy[mypyc]>=2.5,<2.6; python_version != "3.13"

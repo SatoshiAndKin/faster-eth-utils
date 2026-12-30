@@ -3,3 +3,6 @@
 # Hypothesis 6.156+ uses a Rust ABI that does not support CPython 3.13t.
 pydantic==2.12.3
 hypothesis<6.156
+# These compiler and parser versions still build against CPython 3.13t.
+mypy==2.2.0
+ast-serialize==0.6.0
