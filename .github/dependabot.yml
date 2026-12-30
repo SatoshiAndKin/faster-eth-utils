@@ -6,6 +6,8 @@
 version: 2
 updates:
   - package-ecosystem: "pip"
+    cooldown:
+      default-days: 3
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
