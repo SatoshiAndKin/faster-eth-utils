@@ -2,7 +2,9 @@
 requires = [
   "setuptools",
   "wheel",
-  "mypy[mypyc]==2.5.0",
+  # The 3.13t CI constraints choose the compiler that supports that ABI.
+  "mypy[mypyc]>=2.2.0,<=2.5.0; python_version == '3.13'",
+  "mypy[mypyc]==2.5.0; python_version != '3.13'",
   "cchecksum==0.6.0",
   "eth-hash==0.7.1",
   "eth-typing==5.2.1",
